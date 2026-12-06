@@ -2,9 +2,9 @@
 
 # Luis Fernando López
 
-### Systems Engineer | Full-Stack Developer | Cloud & IT Infrastructure
+### Ingeniero de Sistemas | Desarrollador Full-Stack | Arquitectura Cloud e Infraestructura TI
 
-Building digital solutions, scalable applications and technology-driven business processes.
+Desarrollando soluciones digitales, aplicaciones escalables y tecnología orientada a transformar procesos empresariales.
 
 <br/>
 
@@ -15,41 +15,41 @@ Building digital solutions, scalable applications and technology-driven business
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:tu.correo@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-## About Me
+## Sobre mí
 
-I'm a Systems Engineer focused on software development, IT infrastructure and cloud technologies. I enjoy designing and building solutions that connect software engineering with real business needs.
+Soy Ingeniero de Sistemas, enfocado en el desarrollo de software, la administración de infraestructura tecnológica y las soluciones en la nube. Me apasiona diseñar y construir herramientas tecnológicas que conecten la ingeniería de software con las necesidades reales de las empresas.
 
-My experience covers the complete software development lifecycle, from database design and backend architecture to frontend development, deployment and infrastructure administration.
+Cuento con experiencia en diferentes etapas del ciclo de vida del desarrollo de software, desde el diseño de bases de datos y la arquitectura backend hasta el desarrollo frontend, despliegue de aplicaciones y administración de infraestructura tecnológica.
 
-**My main areas of interest:**
+**Mis principales áreas de interés:**
 
-- **Full-Stack Development:** Building modern web applications, RESTful APIs and business management systems.
-- **Cloud & Infrastructure:** Managing Linux servers, cloud environments, deployments and production services.
-- **Database Engineering:** Designing, optimizing and managing relational databases.
-- **Process Automation:** Developing technological solutions to improve operational efficiency and business workflows.
+- **Desarrollo Full-Stack:** Construcción de aplicaciones web, APIs RESTful y sistemas de gestión empresarial.
+- **Cloud e Infraestructura:** Administración de servidores Linux, entornos en la nube, despliegues y servicios en producción.
+- **Ingeniería de Bases de Datos:** Diseño, administración y optimización de bases de datos relacionales.
+- **Automatización de Procesos:** Desarrollo de soluciones tecnológicas para mejorar la eficiencia operativa y los flujos de trabajo empresariales.
 
 ---
 
-## Tech Stack
+## Tecnologías y herramientas
 
-| Category | Technologies |
+| Categoría | Tecnologías |
 |---|---|
-| **Backend & APIs** | Node.js, Express.js, Python, FastAPI, PHP, Laravel, REST APIs |
+| **Backend y APIs** | Node.js, Express.js, Python, FastAPI, PHP, Laravel, APIs REST |
 | **Frontend** | React.js, JavaScript, HTML5, CSS3, Bootstrap |
-| **Databases** | MySQL, MariaDB, SQL Server, PostgreSQL |
-| **Cloud & DevOps** | AWS, Docker, Linux, Apache, PM2 |
-| **Tools & Version Control** | Git, GitHub, Postman, VS Code |
+| **Bases de datos** | MySQL, MariaDB, SQL Server, PostgreSQL |
+| **Cloud y DevOps** | AWS, Docker, Linux, Apache, PM2 |
+| **Herramientas y control de versiones** | Git, GitHub, Postman, Visual Studio Code |
 
 ---
 
-## GitHub Analytics
+## Estadísticas de GitHub
 
 <div align="center">
 
@@ -65,32 +65,32 @@ My experience covers the complete software development lifecycle, from database 
 
 ---
 
-## What Drives Me
+## Mi enfoque profesional
 
-I believe technology should go beyond solving technical problems: it should create value, optimize processes and transform the way organizations work.
+Creo que la tecnología debe ir más allá de resolver problemas técnicos: debe generar valor, optimizar procesos y transformar la manera en que trabajan las organizaciones.
 
-My goal is to continue growing as a software engineer, exploring new technologies and building reliable, scalable and impactful digital solutions.
+Mi objetivo es continuar creciendo como ingeniero de software, explorar nuevas tecnologías y desarrollar soluciones digitales confiables, escalables y de impacto.
 
-**Always learning. Always building. Always improving.**
+**Siempre aprendiendo. Siempre desarrollando. Siempre evolucionando.**
 
 ---
 
 <div align="center">
 
-### Let's Build Something Great Together
+## Construyamos algo extraordinario
 
-I'm interested in connecting with developers, technology professionals and organizations working on innovative projects.
+Me interesa conectar con desarrolladores, profesionales de tecnología y organizaciones que trabajen en proyectos innovadores.
 
-**Open to new challenges, collaboration and professional opportunities.**
+**Abierto a nuevos retos, colaboraciones y oportunidades profesionales.**
 
 <br/>
 
 <a href="https://github.com/lopezluis07">
-  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Explorar%20mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<sub>© 2026 Luis Fernando López · Designed with passion for technology.</sub>
+<sub>© 2026 Luis Fernando López | Tecnología, innovación y desarrollo de software.</sub>
 
 </div>
