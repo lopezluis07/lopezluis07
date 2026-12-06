@@ -2,20 +2,20 @@
 
 # Luis Fernando López
 
-### Ingeniero de Sistemas | Desarrollador Full-Stack | Arquitectura Cloud e Infraestructura TI
+### Ingeniero de Sistemas | Gestor Informático | Desarrollador Full-Stack
 
-Desarrollando soluciones digitales, aplicaciones escalables y tecnología orientada a transformar procesos empresariales.
+Desarrollo de software, liderazgo tecnológico, infraestructura TI y soluciones digitales empresariales.
 
 <br/>
 
 <a href="https://github.com/lopezluis07">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/www.linkedin.com/in/luis-fernando-lópez-cerero-857a47335">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:tu.correo@gmail.com">
-  <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="jhuniorlopex1299@gmail.com">
+<img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -24,73 +24,67 @@ Desarrollando soluciones digitales, aplicaciones escalables y tecnología orient
 
 ## Sobre mí
 
-Soy Ingeniero de Sistemas, enfocado en el desarrollo de software, la administración de infraestructura tecnológica y las soluciones en la nube. Me apasiona diseñar y construir herramientas tecnológicas que conecten la ingeniería de software con las necesidades reales de las empresas.
+Ingeniero de Sistemas orientado al desarrollo de software, gestión de infraestructura tecnológica y liderazgo de procesos de TI. Cuento con experiencia en el diseño, desarrollo e implementación de soluciones tecnológicas, administración de servidores, gestión de bases de datos y soporte de plataformas empresariales.
 
-Cuento con experiencia en diferentes etapas del ciclo de vida del desarrollo de software, desde el diseño de bases de datos y la arquitectura backend hasta el desarrollo frontend, despliegue de aplicaciones y administración de infraestructura tecnológica.
+Actualmente me desempeño como **Gestor Informático en COLOMICH S.A.S.**, liderando la gestión tecnológica de la organización, coordinando procesos de soporte, infraestructura, seguridad informática y desarrollo de soluciones internas para optimizar las operaciones de los diferentes centros de producción y áreas administrativas.
 
-**Mis principales áreas de interés:**
+Mi enfoque combina el desarrollo de software con la administración tecnológica empresarial, buscando implementar soluciones eficientes, seguras y alineadas con los objetivos del negocio.
 
-- **Desarrollo Full-Stack:** Construcción de aplicaciones web, APIs RESTful y sistemas de gestión empresarial.
-- **Cloud e Infraestructura:** Administración de servidores Linux, entornos en la nube, despliegues y servicios en producción.
-- **Ingeniería de Bases de Datos:** Diseño, administración y optimización de bases de datos relacionales.
-- **Automatización de Procesos:** Desarrollo de soluciones tecnológicas para mejorar la eficiencia operativa y los flujos de trabajo empresariales.
+### Áreas de experiencia
+
+- **Liderazgo y gestión de TI:** Planeación, administración y seguimiento de procesos tecnológicos, gestión de recursos, proveedores, proyectos y necesidades de las diferentes áreas de la organización.
+- **Desarrollo de software:** Diseño y construcción de aplicaciones web, sistemas de gestión empresarial, APIs REST y automatización de procesos internos.
+- **Infraestructura tecnológica:** Administración de servidores Linux, servicios en la nube, redes, equipos de comunicaciones y conectividad entre sedes.
+- **Administración de sistemas empresariales:** Soporte y acompañamiento tecnológico de plataformas corporativas, Google Workspace y ERP SIESA Cloud.
+- **Seguridad informática:** Administración de firewall, redes, controles de acceso, videovigilancia y mantenimiento de infraestructura tecnológica.
+- **Soporte técnico:** Gestión de incidentes, mantenimiento preventivo y correctivo, diagnóstico de fallas y acompañamiento a usuarios.
+
+---
+
+## Experiencia tecnológica
+
+### Gestor Informático | COLOMICH S.A.S.
+
+Gestión y liderazgo del área de tecnología, con responsabilidad sobre la infraestructura informática, soporte tecnológico y desarrollo de soluciones internas para los procesos administrativos y operativos de la compañía.
+
+**Principales responsabilidades y proyectos:**
+
+- Liderazgo y coordinación de los procesos del área de Tecnología e Informática.
+- Desarrollo y mantenimiento de aplicaciones internas para la gestión y control de procesos productivos.
+- Diseño y administración de bases de datos y servicios backend.
+- Administración de servidores Linux, servicios alojados en AWS y despliegues de aplicaciones.
+- Gestión de infraestructura de red, conectividad, firewall y comunicaciones entre centros de producción.
+- Administración y soporte de sistemas de videovigilancia y control biométrico.
+- Acompañamiento tecnológico en la operación de SIESA Cloud ERP y Google Workspace.
+- Gestión de inventarios tecnológicos, mantenimiento de equipos y documentación de intervenciones.
+- Implementación de mejoras tecnológicas y automatización de procesos empresariales.
 
 ---
 
 ## Tecnologías y herramientas
 
-| Categoría | Tecnologías |
+| Categoría | Tecnologías y herramientas |
 |---|---|
-| **Backend y APIs** | Node.js, Express.js, Python, FastAPI, PHP, Laravel, APIs REST |
+| **Backend y APIs** | Node.js, Express.js, Python, FastAPI, PHP, Laravel, Sequelize, APIs REST |
 | **Frontend** | React.js, JavaScript, HTML5, CSS3, Bootstrap |
-| **Bases de datos** | MySQL, MariaDB, SQL Server, PostgreSQL |
-| **Cloud y DevOps** | AWS, Docker, Linux, Apache, PM2 |
-| **Herramientas y control de versiones** | Git, GitHub, Postman, Visual Studio Code |
+| **Bases de datos** | MySQL, MariaDB, SQL Server |
+| **Desarrollo móvil** | Kotlin, Android Studio, Jetpack Compose |
+| **Cloud e infraestructura** | AWS, Linux, Ubuntu, Apache, PM2 |
+| **Redes y seguridad** | pfSense, VPN, administración de redes, firewall, Hikvision |
+| **Herramientas** | Git, GitHub, Postman, VS Code, MySQL Workbench |
 
 ---
 
-## Estadísticas de GitHub
+## Enfoque profesional
+
+Me interesa desarrollar soluciones tecnológicas que generen valor para las organizaciones, integrando el desarrollo de software, la infraestructura informática y la automatización de procesos.
+
+Busco continuar fortaleciendo mis conocimientos en arquitectura de software, computación en la nube, DevOps, ciberseguridad y gestión de proyectos tecnológicos.
+
+Mi objetivo es construir soluciones escalables, optimizar infraestructuras y liderar proyectos que conecten la tecnología con las necesidades reales de las empresas.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lopezluis07&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lopezluis07&layout=compact&theme=github_dark&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=lopezluis07&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
----
-
-## Mi enfoque profesional
-
-Creo que la tecnología debe ir más allá de resolver problemas técnicos: debe generar valor, optimizar procesos y transformar la manera en que trabajan las organizaciones.
-
-Mi objetivo es continuar creciendo como ingeniero de software, explorar nuevas tecnologías y desarrollar soluciones digitales confiables, escalables y de impacto.
-
-**Siempre aprendiendo. Siempre desarrollando. Siempre evolucionando.**
-
----
-
-<div align="center">
-
-## Construyamos algo extraordinario
-
-Me interesa conectar con desarrolladores, profesionales de tecnología y organizaciones que trabajen en proyectos innovadores.
-
-**Abierto a nuevos retos, colaboraciones y oportunidades profesionales.**
-
-<br/>
-
-<a href="https://github.com/lopezluis07">
-  <img src="https://img.shields.io/badge/Explorar%20mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<sub>© 2026 Luis Fernando López | Tecnología, innovación y desarrollo de software.</sub>
+**Tecnología | Desarrollo | Infraestructura | Innovación**
 
 </div>
