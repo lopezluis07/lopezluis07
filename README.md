@@ -1,67 +1,39 @@
-# 👋 Hola, soy Luis Fernando Lopez
-
 <div align="center">
 
-**Líder de TI & Desarrollador de Software | Colombia 🇨🇴**
+# Luis Fernando López
+### Ingeniero de Sistemas | Full-Stack Software Engineer & Cloud Architecture
 
-![Open to collaborate](https://img.shields.io/badge/Open%20to-Collaborate-0366d6?style=flat-square)
-![Available for work](https://img.shields.io/badge/Available-for%20work-2ea44f?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)
+[![Email](https://img.shields.io/badge/Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu.correo@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Sobre mí
+### Perfil Técnico
 
-- 🧠 Líder de TI con experiencia en desarrollo de software y gestión de proyectos tecnológicos
-- 💻 Trabajo con tecnologías full-stack: desde el frontend hasta infraestructura cloud
-- 🐳 Apasionado por Docker, AWS y la automatización de procesos
-- 🤝 Abierto a colaborar en proyectos open source y de impacto
-- 📍 Armenia, Quindío, Colombia
+Ingeniero de Sistemas enfocado en el diseño, desarrollo y despliegue de aplicaciones web escalables, APIs RESTful e infraestructura en la nube. Experiencia liderando ciclos completos de desarrollo de software (SDLC), automatización de procesos y administración de servidores en producción.
 
----
-
-## 🛠️ Tecnologías & Herramientas
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+- **Arquitectura & Desarrollo:** Construcción de sistemas full-stack con enfoque en rendimiento, seguridad y código mantenible.
+- **Infraestructura & DevOps:** Despliegue y gestión de entornos Linux, contenedores Docker, servidores web Apache y servicios en AWS.
+- **Integraciones Empresariales:** Desarrollo y consumo de APIs REST, sistemas de facturación electrónica y automatización de flujos operativos.
 
 ---
 
-## 📊 GitHub Stats
+### Stack Tecnológico
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=lopezluis07&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lopezluis07&theme=tokyonight" alt="Profile Summary" />
-
-</div>
+| Área | Tecnologías y Herramientas |
+| :--- | :--- |
+| **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Bases de Datos** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
-## 📬 Contacto
+### Métricas de Actividad
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-PERFIL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:TU-EMAIL@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://TU-PORTFOLIO.com)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=lopezluis07&color=blue&style=flat-square" alt="Profile views" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lopezluis07&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Lenguajes más usados" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=lopezluis07&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" alt="Estadísticas de GitHub" />
 </div>
