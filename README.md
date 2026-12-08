@@ -3,37 +3,24 @@
 
 # Luis Fernando López
 
-### Ingeniero de Sistemas | Gestor Informático | Desarrollador Full-Stack
+### Ingeniero de Sistemas | Desarrollador Full-Stack
 
-Desarrollo de software · Gestión de TI · Infraestructura tecnológica · Cloud
+Desarrollo de aplicaciones web · APIs REST · Bases de datos · Cloud
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lopezluis07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-fernando-l%C3%B3pez-cerero-857a47335)
-[![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhuniorlopex1299@gmail.com)
 
 </div>
 
 ---
 
-### Perfil profesional
+### Sobre mí
 
-Profesional de tecnología con experiencia en **liderazgo y gestión de TI, desarrollo de software e infraestructura tecnológica empresarial**.
+Ingeniero de Sistemas enfocado en el desarrollo de software y la implementación de soluciones tecnológicas. Experiencia en desarrollo Full-Stack, diseño de APIs, administración de bases de datos, infraestructura Linux y servicios en la nube.
 
-Actualmente me desempeño como **Gestor Informático en COLOMICH S.A.S.**, liderando procesos tecnológicos, administrando infraestructura y servidores, coordinando soporte técnico y desarrollando soluciones internas para optimizar los procesos administrativos y productivos.
+Interesado en construir aplicaciones escalables, automatizar procesos y desarrollar soluciones que resuelvan problemas reales.
 
-### Experiencia profesional
-
-**Gestor Informático | COLOMICH S.A.S.**
-
-- Liderazgo y gestión del área de Tecnología e Informática.
-- Desarrollo de aplicaciones web y sistemas internos de gestión empresarial.
-- Administración de servidores Linux, AWS y bases de datos.
-- Gestión de redes, firewall, VPN y conectividad entre centros de producción.
-- Administración y soporte de Google Workspace y SIESA Cloud ERP.
-- Gestión de seguridad informática, videovigilancia y control de acceso.
-- Coordinación de soporte técnico, mantenimiento y proyectos tecnológicos.
-
-### Stack tecnológico
+### Tecnologías
 
 | Área | Tecnologías |
 |---|---|
@@ -42,13 +29,19 @@ Actualmente me desempeño como **Gestor Informático en COLOMICH S.A.S.**, lider
 | Bases de datos | MySQL, MariaDB, SQL Server |
 | Cloud e infraestructura | AWS, Linux, Ubuntu, PM2 |
 | Desarrollo móvil | Kotlin, Android Studio, Jetpack Compose |
-| Herramientas | Git, GitHub, Postman, MySQL Workbench |
-| Redes y seguridad | pfSense, VPN, Firewall, Hikvision |
+| Herramientas | Git, GitHub, Postman |
+| Redes y seguridad | pfSense, VPN, Firewall |
+
+---
+
+### Proyectos destacados
+
+Aquí encontrarás proyectos de desarrollo de software, aplicaciones empresariales, automatización de procesos y soluciones tecnológicas.
 
 ---
 
 <div align="center">
 
-**Desarrollo de software · Liderazgo tecnológico · Soluciones empresariales**
+**Desarrollando soluciones. Aprendiendo nuevas tecnologías.**
 
 </div>
