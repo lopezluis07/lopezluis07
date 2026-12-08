@@ -32,14 +32,6 @@ Interesado en construir aplicaciones escalables, automatizar procesos y desarrol
 | Herramientas | Git, GitHub, Postman |
 | Redes y seguridad | pfSense, VPN, Firewall |
 
----
-
-### Proyectos destacados
-
-Aquí encontrarás proyectos de desarrollo de software, aplicaciones empresariales, automatización de procesos y soluciones tecnológicas.
-
----
-
 <div align="center">
 
 **Desarrollando soluciones. Aprendiendo nuevas tecnologías.**
